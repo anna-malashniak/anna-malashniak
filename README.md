@@ -12,7 +12,7 @@ with the eye of a brand designer and the experience of a design teacher.
 - Brand identity, visual communication and print — 8+ years of design practice
 
 ### 🛠 Recent work
-- **Demo-exam trainer with AI checking** — launched at Hexlet College, 70+ students train on it
+- **Demo-exam trainer with AI checking** — launched at Hexlet College, 100+ students train on it
 - **Moodle courses** — sport specialty program and demo-exam theory for programming students
 - **Brand & campaign design** — seasonal campaigns, rebranding and visual identity for clients in Latin America
 
